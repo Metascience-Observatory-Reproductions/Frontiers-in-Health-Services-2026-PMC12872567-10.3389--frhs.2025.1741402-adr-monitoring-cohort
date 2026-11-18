@@ -10,6 +10,10 @@
 
 Hao Jing, Du Jie, Wang Zhong, Ma Xiao, Zhang Qingxuan, Li Sha, Zhang Shuai, Xiao Yunyan, Lv Mingxiao, Liu Yahui (names as listed in Europe PMC). "Active monitoring vs. spontaneous reporting of antineoplastic drug–related adverse drug reactions: evidence from the Chinese hospital pharmacovigilance system." *Frontiers in Health Services* 2026; 5: 1741402. [doi:10.3389/frhs.2025.1741402](https://doi.org/10.3389/frhs.2025.1741402) · [Europe PMC](https://europepmc.org/article/PMC/PMC12872567).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Table2.xlsx` (one sheet, `Sheet1`) is one of three supplementary files, with `Table1.docx` (Supplementary Tables S1–S4) and `Datasheet1.pdf` (an R script). `table2_xlsx.csv` is the sheet, transcribed cell for cell (checked against the workbook): 500 rows, columns `ID, Sex, Age, BMI, Cancer_Type, Therapy_Type, Concomitant_Drugs, Hepatic_Renal_Dysfunction, Duration_≥14d, ADR, ADR_Severity, ADR_Type, Monitoring_Type, Detection_Time, Outcome, Age_Group`. The 320 patients without an ADR have "None" in four columns and an empty `Detection_Time`.
@@ -177,7 +181,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "The author(s) declared that financial support was not received for this work and/or its publication."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
